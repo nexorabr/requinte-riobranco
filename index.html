@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Requinte Doceria | Bolos e tortas em Rio Branco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2f1f1a;--marrom:#4a3128;--ouro:#c9a24d;--creme:#f7eedf;--areia:#e9d6b4;--coco:#a8642b;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--creme);color:var(--cacau);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Libre Caslon Display',serif;font-weight:400;line-height:1.02}
+a{color:inherit}
+.btn{display:inline-block;background:var(--ouro);color:var(--cacau);font-weight:700;text-decoration:none;padding:15px 24px;border-radius:4px;letter-spacing:.02em}
+.btn.o{background:none;border:1.5px solid var(--creme);color:var(--creme)}
+.sec{padding:72px var(--m)}
+.in{max-width:1120px;margin:0 auto}
+.rot{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-bottom:16px}
+.esc{background:var(--cacau);color:var(--creme)}.esc .rot{color:var(--ouro)}
+.cla .rot{color:var(--coco)}
+/* topo */
+.topo{background:var(--cacau);color:var(--creme)}
+.topo .foto{aspect-ratio:4/4.6;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.topo .tx{padding:36px var(--m) 52px}
+.topo h1{font-size:clamp(46px,13vw,92px);margin:10px 0 18px}.topo h1 em{color:var(--ouro);font-style:normal}
+.topo p.l{max-width:30em;color:#e6d8c2;margin-bottom:26px}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+.nota{display:flex;gap:10px;align-items:center;margin-top:28px;font-size:15px;color:#e6d8c2}.nota b{font-family:'Libre Caslon Display',serif;font-size:34px;color:var(--ouro);font-weight:400}
+.nome{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro);font-weight:700}
+@media(min-width:860px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,860px)}.topo .foto{aspect-ratio:auto;order:2;height:100%}.topo .tx{align-self:center;padding:60px 56px}}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--cacau);padding:18px var(--m);text-align:center;font-weight:700;letter-spacing:.04em}
+/* vitrine */
+.vit h2,.gal h2,.mont h2,.duv h2,.hor h2,.dep h2{font-size:clamp(38px,9vw,64px);margin-bottom:12px}
+.vit .sub{max-width:34em;margin-bottom:38px}
+.cards{display:grid;gap:34px}
+.card{background:#fff8ec;box-shadow:10px 10px 0 var(--areia);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/4.4;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:22px 22px 26px}.card h3{font-size:32px;margin-bottom:8px}.card p{margin-bottom:18px;color:#5a4538}
+.card.larga .pic{aspect-ratio:1400/569}
+.card .btn{background:var(--marrom);color:var(--creme)}
+@media(min-width:860px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card.larga{grid-column:span 6;flex-direction:row}.card.larga .pic{aspect-ratio:auto;flex:1.4}.card.larga .t{flex:1;align-self:center}}
+/* a casa */
+.casa{background:var(--marrom);color:var(--creme)}.casa .rot{color:var(--ouro)}
+.casa .g{display:grid;gap:30px}
+.casa h2{font-size:clamp(36px,8vw,60px);margin-bottom:16px}
+.casa .pic{aspect-ratio:4/4.4;overflow:hidden;border:6px solid var(--ouro)}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{color:#ead9c0;margin-bottom:14px}
+@media(min-width:860px){.casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+/* frase */
+.frase{background:var(--ouro);color:var(--cacau);padding:84px var(--m);text-align:center}
+.frase p{font-family:'Libre Caslon Display',serif;font-size:clamp(34px,8.5vw,64px);line-height:1.08;max-width:15em;margin:0 auto}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.gal .gr .pic{aspect-ratio:3/4;overflow:hidden}.gal .gr .pic img{width:100%;height:100%;object-fit:cover}
+.gal .gr .pic.w{grid-column:span 2;aspect-ratio:16/10}
+/* depoimentos */
+.dep{background:var(--areia)}
+.dep blockquote{background:var(--creme);padding:26px;margin-top:20px;border-left:6px solid var(--ouro);font-family:'Libre Caslon Display',serif;font-size:24px;line-height:1.3}
+.dep cite{display:block;font:500 14px 'Hanken Grotesk',sans-serif;letter-spacing:.06em;margin-top:12px;color:#6a5040;font-style:normal}
+/* pedido */
+.mont form{margin-top:26px;display:grid;gap:18px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:12px}
+.mont label{display:block;min-width:0}
+fieldset label{border:1.5px solid #6d5043;padding:14px 16px;border-radius:4px;cursor:pointer;display:flex;gap:12px;align-items:center}
+fieldset label:has(input[type=checkbox]:checked){background:var(--ouro);color:var(--cacau);border-color:var(--ouro);font-weight:700}
+label:has(:focus-visible){outline:3px solid var(--creme);outline-offset:2px}
+.mont input[type=text]{width:100%;padding:14px;font:inherit;border:1.5px solid #6d5043;background:#fff8ec;color:var(--cacau);border-radius:4px}
+.mont [data-msg]{background:#3d2a23;padding:16px;border-radius:4px;color:#ead9c0;font-size:15px}
+.mont .btn{text-align:center}
+/* duvidas */
+details{border-top:1.5px solid var(--cacau);padding:18px 0}details:last-of-type{border-bottom:1.5px solid var(--cacau)}
+summary{font-family:'Libre Caslon Display',serif;font-size:26px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+details p{margin-top:10px;max-width:38em}
+.duv .in>div{margin-top:28px}
+/* horario */
+.hor{background:var(--marrom);color:var(--creme)}.hor .rot{color:var(--ouro)}
+.hor .g{display:grid;gap:30px}
+.hor table{border-collapse:collapse;width:100%}.hor td{padding:12px 0;border-bottom:1px solid #6d5043}.hor td:last-child{text-align:right}
+.hor .end{font-size:20px;margin-bottom:18px}
+@media(min-width:860px){.hor .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{background:var(--cacau);color:#cdb99d;padding:34px var(--m) 120px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .35s;text-align:center;box-shadow:0 6px 20px #0006}
+.fixo.v{transform:none}
+@media(min-width:860px){.fixo{display:none}}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/f2.jpg" alt="Bolo de coco com frutas e brigadeiros brancos" width="1200" height="1600" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="nome" data-abre="0">Requinte Doceria · Rio Branco</p>
+  <h1 data-abre="1">Bolo de<br>verdade,<br><em>feito com requinte.</em></h1>
+  <p class="l" data-abre="2">Bolos, tortas e fatias da Requinte Doceria. Escolha o seu e peça direto pelo WhatsApp.</p>
+  <div class="bts" data-abre="3" data-cta-topo><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20da%20Requinte%20Doceria%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a><a class="btn o" data-btn href="#vitrine">Ver os bolos</a></div>
+  <div class="nota" data-abre="4"><b>4,6</b><span>nota no Google, com 284 avaliações</span></div>
+ </div>
+</header>
+<div class="faixa">284 avaliações no Google · nota 4,6 · Floresta, Rio Branco</div>
+
+<section class="sec cla vit" id="vitrine"><div class="in">
+ <p class="rot">A vitrine</p><h2>O que a casa faz</h2><p class="sub">Toque em pedir e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card"><div class="pic"><img src="img/f2.jpg" loading="lazy" alt="Bolo de coco" width="1200" height="1600"></div><div class="t"><h3>Bolo de coco com frutas</h3><p>Cobertura de coco tostado, brigadeiros brancos, abacaxi e cereja no topo.</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20coco%20com%20frutas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/f3.jpg" loading="lazy" alt="Fatia de torta" width="1200" height="1600"></div><div class="t"><h3>Fatia de torta</h3><p>Camadas de massa, creme e coco, com granulado de chocolate. Para quem quer provar um pedaço.</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20fatia%20de%20torta.%20Quais%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/f5.jpg" loading="lazy" alt="Bolo de chocolate com brigadeiros" width="1200" height="1600"></div><div class="t"><h3>Bolo de chocolate</h3><p>Coberto de granulado, com flor de creme e brigadeiros no meio.</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20chocolate%20com%20brigadeiros.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/f4.jpg" loading="lazy" alt="Bolo com bombons" width="1200" height="1348"></div><div class="t"><h3>Bolo com bombons</h3><p>Camada de chocolate com cobertura branca escorrida, fios de chocolate e bombons por cima.</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20com%20bombons.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card larga"><div class="pic"><img src="img/colagem.jpg" loading="lazy" alt="Bolinhos individuais e fatias em caixa" width="1400" height="569"></div><div class="t"><h3>Bolinhos e fatias em caixa</h3><p>Os bolinhos individuais de granulado e coco e as fatias de bolo embaladas, como no cartaz da casa.</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20os%20bolinhos%20individuais%20e%20as%20fatias%20em%20caixa.%20O%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir estes</a></div></article>
+ </div>
+</div></section>
+
+<section class="sec casa"><div class="in g">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" loading="lazy" alt="Fachada da Requinte Doceria" width="1000" height="1100"></div></div>
+ <div><p class="rot">A casa</p><h2>No bairro Floresta, em Rio Branco</h2><p>A Requinte Doceria fica na Rua Rio de Janeiro, 1566, conjunto 4. Quem já provou deixou 284 avaliações no Google, com nota 4,6.</p><p>Passe por lá de segunda a sábado ou peça pelo WhatsApp.</p><a class="btn" data-btn href="https://maps.google.com/?cid=12043823063685294921" target="_blank" rel="noopener">Ver no mapa</a></div>
+</div></section>
+
+<section class="frase"><p data-palavras>Bolo bonito por fora, gostoso por dentro.</p></section>
+
+<section class="sec cla gal"><div class="in"><p class="rot">De perto</p><h2>Cada detalhe</h2>
+ <div class="gr">
+  <div class="pic w"><img src="img/coco-topo.jpg" loading="lazy" alt="Topo do bolo de coco" width="1200" height="800"></div>
+  <div class="pic"><img src="img/fatia-det.jpg" loading="lazy" alt="Camadas da fatia" width="1000" height="1000"></div>
+  <div class="pic"><img src="img/bombom-det.jpg" loading="lazy" alt="Bombons e fios de chocolate" width="1000" height="1000"></div>
+  <div class="pic w"><img src="img/choc-topo.jpg" loading="lazy" alt="Flor de creme e brigadeiros" width="1200" height="800"></div>
+  <div class="pic"><img src="img/coco-lado.jpg" loading="lazy" alt="Lateral do bolo de coco" width="1000" height="1000"></div>
+  <div class="pic"><img src="img/f5.jpg" loading="lazy" alt="Bolo de chocolate" width="1000" height="1000"></div>
+ </div></div></section>
+
+<section class="sec dep"><div class="in"><p class="rot" style="color:var(--coco)">Quem deu 5 estrelas</p><h2>Direto do Google</h2>
+ <blockquote>Bolos deliciosos! O bolo em fatia é viciante! Tbm já comprei bolo de aniversário. É bonito e gostoso.<cite>Jullian T., no Google</cite></blockquote>
+ <blockquote>Doces e tortas deliciosos e ótimo atendimento!<cite>Grazielle G., no Google</cite></blockquote>
+</div></section>
+
+<section class="sec esc mont"><div class="in"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2><p>Marque o que você quer e a mensagem se escreve sozinha.</p>
+<form data-pedido="5568999281616" data-oi="Oi, Requinte Doceria! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>Escolha o que quiser</legend>
+  <label><input type="checkbox" value="bolo de coco com frutas">Bolo de coco com frutas</label>
+  <label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label>
+  <label><input type="checkbox" value="bolo com bombons">Bolo com bombons</label>
+  <label><input type="checkbox" value="fatia de torta">Fatia de torta</label>
+  <label><input type="checkbox" value="bolinhos individuais">Bolinhos individuais</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Requinte Doceria! Vim pelo site e quero fazer um pedido.</p>
+ <a class="btn" data-btn data-envia href="https://wa.me/5568999281616" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="sec cla duv"><div class="in"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2><div>
+ <details><summary>Como faço o pedido?</summary><p>Escolha no monte o pedido ou toque em "Pedir este" no bolo que quiser. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+ <details><summary>Que dias vocês abrem?</summary><p>De segunda a sábado, das 8h às 11h50 e das 13h às 17h30. Domingo fechado.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>Dá. Fica na Rua Rio de Janeiro, 1566, conjunto 4, bairro Floresta, Rio Branco.</p></details>
+ <details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></div></section>
+
+<section class="sec hor"><div class="in g">
+ <div><p class="rot">Horário e endereço</p><h2>Venha ou peça</h2><p class="end">R. Rio de Janeiro, 1566, Conj. 4<br>Floresta, Rio Branco - AC<br>CEP 69918-012</p><a class="btn" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20da%20Requinte%20Doceria%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <table><tr><td>Segunda a sábado</td><td>8h às 11h50<br>13h às 17h30</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+</div></section>
+<footer>Requinte Doceria · Rio Branco, Acre · (68) 99928-1616</footer>
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5568999281616?text=Oi%21%20Vim%20pelo%20site%20da%20Requinte%20Doceria%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
